@@ -5,6 +5,18 @@ Aplicación de escritorio para gestionar un taller de latonería y pintura, que 
 ## El problema
 El taller necesitaba controlar vehículos, trabajos y dinero en un solo lugar.
 
+## Capturas
+
+Datos de ejemplo, no corresponden a clientes reales.
+
+**Visor 3D para marcar daños**
+
+![Visor 3D con dos daños marcados](capturas/visor-3d.png)
+
+**Tablero**
+
+![Tablero con órdenes y alertas](capturas/tablero.png)
+
 ## Qué hace
 - Órdenes de trabajo, clientes y vehículos
 - Inventario con alertas de poca existencia
